@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arwa Yousif · Data Analyst</title>
+<meta name="description" content="Portfolio of Arwa Yousif, Data Analyst with a Software Engineering background.">
+<style>
+:root{--ink:#172033;--muted:#586079;--accent:#0f766e;--bg:#f6f8f8;--card:#fff;--line:#e1e7e8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);z-index:2}
+nav .wrap{display:flex;flex-wrap:wrap;gap:4px 18px;padding-top:12px;padding-bottom:12px}
+nav a{color:var(--muted);text-decoration:none;font-size:.92rem}
+header{padding:56px 0 40px}
+.photo{width:130px;height:130px;border-radius:50%;object-fit:cover;margin-bottom:18px}
+h1{font-size:clamp(2rem,7vw,3.2rem);line-height:1.15}
+h2{font-size:1.6rem;margin-bottom:18px}
+h3{font-size:1.18rem;margin:6px 0}
+section{padding:36px 0;border-top:1px solid var(--line)}
+.role{color:var(--accent);font-weight:600;margin:6px 0 14px}
+.lead{font-size:1.15rem;max-width:620px;color:var(--muted)}
+.btn{display:inline-block;margin:18px 8px 0 0;padding:10px 18px;border-radius:8px;border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-weight:600}
+.btn.main{background:var(--accent);color:#fff}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card p{color:var(--muted)}
+.project{margin-bottom:20px}
+.project img{width:100%;border-radius:8px;border:1px solid var(--line);margin-top:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span,.steps li{background:#e6f2f1;color:#115e59;border-radius:20px;padding:3px 12px;font-size:.82rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:14px 0}
+.stats div{border-left:3px solid var(--accent);padding-left:10px;color:var(--muted);font-size:.85rem}
+.stats b{display:block;font-size:1.35rem;color:var(--ink)}
+.project a{color:var(--accent);font-weight:600;display:inline-block;margin-top:12px}
+.steps{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.job{margin-bottom:18px}
+.job small{color:var(--accent);font-weight:600}
+footer{padding:24px 0;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header class="wrap">
+<img class="photo" src="photo.jpg" alt="Arwa Yousif" onerror="this.remove()">
+<h1>Arwa Yousif</h1>
+<p class="role">Data Analyst · Khartoum, Sudan</p>
+<p class="lead">I turn raw data into clear insights that support decisions, with a software engineering background behind the analysis.</p>
+<a class="btn main" href="#projects">View projects</a>
+<a class="btn" href="https://github.com/arwa222786">GitHub</a>
+</header>
+
+<main class="wrap">
+<section id="about">
+<h2>About</h2>
+<p>I am a Software Engineering graduate from Sudan University of Science and Technology (2023), building my career in data analysis. I work part-time as a Data Analyst at Data Lab Research and freelance, including helping university students analyse their graduation research.</p>
+<p>I have also developed apps with Flutter, and I work in both Arabic and English.</p>
+<h3 style="margin:22px 0 10px">How I work</h3>
+<ol class="steps"><li>1. Question</li><li>2. Data exploration</li><li>3. Cleaning</li><li>4. Modeling</li><li>5. Analysis</li><li>6. Insights</li></ol>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<article class="card project">
+<div class="tags"><span>Power BI</span><span>DAX</span><span>Star schema</span></div>
+<h3>Superstore Sales Dashboard</h3>
+<p>A 6-page dashboard analysing sales from 2014 to 2017, with a dedicated loss analysis and synchronised slicers on every page.</p>
+<div class="stats">
+<div><b>$2.30M</b>sales</div><div><b>$286K</b>profit</div><div><b>12.5%</b>margin</div>
+<div><b>5,009</b>orders</div><div><b>793</b>customers</div><div><b>22</b>DAX measures</div>
+</div>
+<img src="sales.png" alt="Superstore Sales Dashboard screenshot" onerror="this.remove()">
+<a href="https://github.com/arwa222786/Sales-Dashboard">See the project on GitHub →</a>
+</article>
+
+<article class="card project">
+<div class="tags"><span>Power BI</span><span>Forecasting</span></div>
+<h3>Adventure Works Executive Performance Report</h3>
+<p>An interactive report on sales performance, product categories, customer reach, sales trends, forecasting, and the relationship between sales quantities and revenue.</p>
+<img src="adventure.png" alt="Adventure Works report screenshot" onerror="this.remove()">
+<a href="https://github.com/arwa222786/Adventure-works-Executive-Performance-Report">See the project on GitHub →</a>
+</article>
+
+<article class="card project">
+<div class="tags"><span>Python</span><span>Pandas</span><span>Streamlit</span><span>API</span></div>
+<h3>User Profile Insight</h3>
+<p>An interactive dashboard that fetches data from the Random User API, processes it with Pandas, and provides demographic insights through statistics, visualizations and dynamic filters.</p>
+<img src="users.png" alt="User Profile Insight screenshot" onerror="this.remove()">
+<a href="https://github.com/arwa222786/User-profile-insight">See the project on GitHub →</a>
+</article>
+
+<article class="card project">
+<div class="tags"><span>Excel</span><span>Dashboard</span></div>
+<h3>Inventory &amp; Sales Management Dashboard</h3>
+<p>An Excel dashboard for managing inventory and sales, with sample data analysis.</p>
+<img src="inventory.png" alt="Inventory and sales dashboard screenshot" onerror="this.remove()">
+<a href="https://github.com/arwa222786/inventory-sales-excel">See the project on GitHub →</a>
+</article>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Power BI</h3><p>Interactive reports, DAX measures and data modeling</p></div>
+<div class="card"><h3>Excel</h3><p>Dashboards, analysis and reporting</p></div>
+<div class="card"><h3>Python</h3><p>Pandas for data processing, Streamlit for interactive apps</p></div>
+<div class="card"><h3>SQL</h3><p>Querying relational databases</p></div>
+<div class="card"><h3>Flutter &amp; Dart</h3><p>Mobile app development</p></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="job"><small>Jan 2026 – Present</small><h3>Data Analyst (part-time)</h3><p>Data Lab Research, Khartoum</p></div>
+<div class="job"><small>Sep 2026 – Oct 2026</small><h3>Quality and Self-Assessment Officer</h3><p>AlFajr College of Science and Technology</p></div>
+<div class="job"><small>Nov 2025 – Aug 2026</small><h3>Quality and Self-Assessment Officer</h3><p>Riyadh International College</p></div>
+<div class="job"><small>2025 – Present</small><h3>Educational Content Creator</h3><p>YouTube</p></div>
+<div class="job"><h3>Freelance Data Analyst</h3><p>Including analysis support for university graduation research</p></div>
+<h3 style="margin-top:24px">Education</h3>
+<p>B.Sc. in Software Engineering, Sudan University of Science and Technology, 2023</p>
+</section>
+
+<section id="contact">
+<h2>Let's talk</h2>
+<p>I am open to data analysis opportunities and freelance projects.</p>
+<a class="btn main" href="mailto:arwayousif901@gmail.com">Email me</a>
+<a class="btn" href="https://github.com/arwa222786">GitHub</a>
+</section>
+</main>
+<footer class="wrap">© 2026 Arwa Yousif</footer>
+</body>
+</html>
